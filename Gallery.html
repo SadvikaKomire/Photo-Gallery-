@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .grid-container{
+    width:900px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    }
+
+    nav ul{
+        list-style: none;
+        display: flex;
+        justify-content: flex-end;
+        gap: 20px;
+        text-decoration: none;
+        
+    }
+
+    .section{
+        width: 70%;   
+    }
+
+    h1{
+        padding-left:90px ;
+    }
+
+    h2{
+        margin-bottom: 20px;
+        font-size: 22px;
+        padding-left: 90px;
+    }
+
+    .first-image {
+    display: flex;
+    justify-content: center; 
+    gap: 15px;
+    }
+
+    .second-image{
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .next-section{
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .first-image img {
+     object-fit: cover;
+    }
+
+   .grid-item1 img{
+    width:570px;
+    height:175px;
+    }
+
+  .grid-item2 {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 290px;
+   }
+
+  .grid-item2 img {
+    width: 90px;  
+    height: 80px; 
+    object-fit: cover;
+  }
+
+ .second-image img{
+    width: 285px;
+    height: 170px;
+    object-fit: cover;
+  }
+
+ .next-section img{
+    width: 285px;
+    height: 170px;
+    object-fit: cover;
+ }
+
+ .last-grid{
+     display: flex;
+    justify-content: flex-start;
+     gap: 15px;
+ }
+
+ p{
+    padding-left: 80px;
+    width:350px;
+ }
+
+</style>
+<body>
+    <div class="grid-container">
+            <h1>SimpleTape</h1>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="section">
+        <div class="first-grid">
+        <h2 style="padding-left: 700px;font-size:15px ;">Latest from the gallery</h2>
+        <div class="first-image">
+        <div class="grid-item1"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1zwhySGCEBxRRFYIcQgvOLOpRGqrT3d7Qng&s"></div>
+        <div class="grid-item2">
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s">
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s">
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s">
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s">
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s">
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s">
+        </div>
+        </div>
+        </div>
+
+        <div class="second-grid">
+            <h2>Our best work</h2>
+        <div class="second-image">    
+        <div class="grid-item3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s" alt="Gallery Image">
+        </div>
+        <div class="grid-item3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s" alt="Gallery Image">
+        </div>
+        <div class="grid-item4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s" alt="Gallery Image"> </div>
+        </div>
+
+        <div class="next-section">
+        <div class="grid-item5">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s" alt="Gallery Image">
+        </div>
+        <div class="grid-item6">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s" alt="Gallery Image">
+        </div>
+        <div class="grid-item7">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s" alt="Gallery Image">
+        </div>
+        </div>
+        </div>
+
+        <div class="last-grid">
+        <div class="grid-item8">
+            <h2>What we do</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed justo vitae eros euismod volutpat.</p>
+
+        </div>
+        <div class="grid-item9">
+            <h2>How to Contact Us</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed justo vitae eros euismod volutpat.</p>
+        </div>
+        </div>
+        </div>
+
+
+
+    </div>
+</body>
+</html>
